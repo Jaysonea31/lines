@@ -1,0 +1,52 @@
+body {
+    /* Basic reset and background color */
+    margin: 0;
+    padding: 0;
+    background-color: #191919; /* Dark background enhances the glow effect */
+    display: flex; /* Centers the line vertically */
+    justify-content: center; /* Centers the line horizontally */
+    align-items: center; /* Centers the line vertically */
+    min-height: 100vh;
+}
+
+.glowing-line-horizontal {
+    /* --- Line Dimensions --- */
+    /* Fixed width (thickness) of the horizontal line */
+    height: 3px; 
+    
+    /* Responsive length: Occupies 80% of the viewport's width */
+    width: 99vw; 
+    
+    /* Line Color */
+    background-color: #EA00D9;
+
+    /* --- Glow Effect --- */
+    box-shadow: 
+        0 0 5px #EA00D9,   /* Inner glow: 5px blur */
+        0 0 10px #EA00D9,  /* Medium glow: 10px blur */
+        0 0 20px #EA00D9;  /* Outer, soft glow: 20px blur */
+    
+    /* Ensures smooth resizing of the line */
+    transition: width 0.3s ease-out;
+}
+
+.glowing-line-vertical {
+    /* --- Line Dimensions --- */
+    /* Fixed width (thickness) of the horizontal line */
+    height: 99vh; 
+    
+    /* Responsive length: Occupies 80% of the viewport's width */
+    width: 3px; 
+    
+    /* Line Color */
+    background-color: #EA00D9;
+
+    /* --- Glow Effect --- */
+    box-shadow: 
+        0 0 5px #EA00D9,   /* Inner glow: 5px blur */
+        0 0 10px #EA00D9,  /* Medium glow: 10px blur */
+        0 0 20px #EA00D9;  /* Outer, soft glow: 20px blur */
+    
+    /* Ensures smooth resizing of the line */
+    transition: width 0.3s ease-out;
+}
